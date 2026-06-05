@@ -1,0 +1,9 @@
+{
+  "name": "filmKutusu",
+  "description": "Kendi oluşturduğum CloudStream film ve dizi eklentileri.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    " https://filmkutusu.com.tr/"
+	"https://ultraizle.org/"
+  ]
+}
